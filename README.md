@@ -126,6 +126,7 @@ This list was taken directly from [i-inteligence's](http://www.i-intelligence.eu
 * [Teoma](http://www.teoma.com)
 * [Wolfram Alpha](http://www.wolframalpha.com)
 * [Yahoo! Search](http://www.yahoo.com) - 
+* [SpecStream](https://specstream.ai/data) : Live web search and 13.8M+ structured public datasets covering global companies, domains, patent innovators, and nonprofits with source URLs.
 
 ## [↑](#contents) Main National Search Engines
 
